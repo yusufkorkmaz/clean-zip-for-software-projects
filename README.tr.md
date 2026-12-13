@@ -2,6 +2,8 @@
 
 Proje klasöründen kaynak kod ZIP'i oluşturur; bağımlılıkları, derleme çıktılarını ve yaygın medya/ikili dosyaları dışlar.
 
+[Clean Zip proje sayfası · Yusuf Korkmaz](https://www.yusufkorkmaz.dev/clean-zip)
+
 Kurulum ve kullanım için bilgisayarını seç:
 
 | [For Mac](macos/README.tr.md) | [For Windows](windows/README.tr.md) |
