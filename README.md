@@ -2,6 +2,8 @@
 
 Create a source-code ZIP from a project folder, excluding dependencies, build output and common binary/media files.
 
+[Clean Zip project page in Turkish · Yusuf Korkmaz](https://www.yusufkorkmaz.dev/clean-zip)
+
 Choose your computer for installation and usage:
 
 | [For Mac](macos/README.md) | [For Windows](windows/README.md) |
